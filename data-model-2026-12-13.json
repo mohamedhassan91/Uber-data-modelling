@@ -1,0 +1,2020 @@
+{
+  "tables": [
+    {
+      "id": "table-id-1797110669502-h83pp3ipr",
+      "name": "RIDERS",
+      "fields": [
+        {
+          "id": "field-id-1797110669502-9gucqz8gj",
+          "name": "Rider_id",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": false,
+          "isUnique": true
+        },
+        {
+          "id": "field-1797110900198",
+          "name": "email",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797110933113",
+          "name": "phone",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797110945032",
+          "name": "name",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797111080310",
+          "name": "age",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797110975623",
+          "name": "profile_image_url",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797111009008",
+          "name": "is_active",
+          "type": "BOOLEAN",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797111051247",
+          "name": "created_at",
+          "type": "TIMESTAMP",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "table-id-1797111172310-69xz0hpxb",
+      "name": "Rides",
+      "fields": [
+        {
+          "id": "field-1797111211281",
+          "name": "ride_id",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797111314667",
+          "name": "rider_id",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "table-id-1797110669502-h83pp3ipr",
+            "fieldId": "field-id-1797110669502-9gucqz8gj"
+          }
+        },
+        {
+          "id": "field-1797111412064",
+          "name": "driver_id",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "table-id-1797113226015-ynlr4s741",
+            "fieldId": "field-1797113260770"
+          }
+        },
+        {
+          "id": "field-1797111581949",
+          "name": "vehicle_id ",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "table-id-1797113593743-w0re41etq",
+            "fieldId": "field-1797113640802"
+          }
+        },
+        {
+          "id": "field-1797111676068",
+          "name": "pickup_latitude ",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797111743976",
+          "name": "pickup_longtitute",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797111804717",
+          "name": "pickup_adress",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797111819407",
+          "name": "destination_lattitude",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797111896318",
+          "name": "destination_longitude",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797111972971",
+          "name": "destination_address",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797112096181",
+          "name": "requested_vehicletype",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797112129447",
+          "name": "status",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797112191437",
+          "name": "estimated_fare",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797112227567",
+          "name": "final_fare",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797112270045",
+          "name": "distance_km",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797112334055",
+          "name": "duration_minutes",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797112438137",
+          "name": "requested_at",
+          "type": "TIMESTAMP",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797112457139",
+          "name": "matched_at",
+          "type": "TIMESTAMP",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797112793892",
+          "name": "pickup_at",
+          "type": "TIMESTAMP",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797112813113",
+          "name": "completed_at",
+          "type": "TIMESTAMP",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797112890010",
+          "name": "cancelled_at",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "table-id-1797113226015-ynlr4s741",
+      "name": "Drivers",
+      "fields": [
+        {
+          "id": "field-1797113260770",
+          "name": "driver_id",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113284190",
+          "name": "email",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113309501",
+          "name": "phone",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113325158",
+          "name": "name",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113342141",
+          "name": "liscence_number",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113363610",
+          "name": "profile_image_url",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113391934",
+          "name": "rating",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113411063",
+          "name": "total_rides",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113450124",
+          "name": "is_active",
+          "type": "BOOLEAN",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113474032",
+          "name": "is_online",
+          "type": "BOOLEAN",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113506068",
+          "name": "created_at",
+          "type": "TIMESTAMP",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "table-id-1797113593743-w0re41etq",
+      "name": "vehicales",
+      "fields": [
+        {
+          "id": "field-1797113640802",
+          "name": "vehicle_id",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113666932",
+          "name": "driver_id",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "table-id-1797113226015-ynlr4s741",
+            "fieldId": "field-1797113260770"
+          }
+        },
+        {
+          "id": "field-1797113715179",
+          "name": "license_plate",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113743894",
+          "name": "company",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113747785",
+          "name": "model",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113764723",
+          "name": "year",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113768832",
+          "name": "color",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797113804140",
+          "name": "vehicle_type",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "table-id-1797185351093-l7ov7cv0i",
+      "name": "Driver_location",
+      "fields": [
+        {
+          "id": "field-1797185940742",
+          "name": "location_id",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797185966801",
+          "name": "driver_id",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": true,
+          "foreignKey": {
+            "tableId": "table-id-1797113226015-ynlr4s741",
+            "fieldId": "field-1797113260770"
+          }
+        },
+        {
+          "id": "field-1797186035405",
+          "name": "latitude",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797186060770",
+          "name": "longtiude",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": true
+        },
+        {
+          "id": "field-1797186099226",
+          "name": "heading",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797186145955",
+          "name": "speedkm",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797186185866",
+          "name": "accuracemeters",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797186215984",
+          "name": "updated_at",
+          "type": "TIMESTAMP",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "table-id-1797186270539-qwghlo2es",
+      "name": "pricing_zone",
+      "fields": [
+        {
+          "id": "field-1797186451413",
+          "name": "zone_id",
+          "type": "VARCHAR(255)",
+          "isPrimary": true,
+          "isNullable": true,
+          "isUnique": true
+        },
+        {
+          "id": "field-1797186877329",
+          "name": "zone_name",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797187964760",
+          "name": "boundary_polygon",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797187986863",
+          "name": "base_rate_per_km",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797188079635",
+          "name": "base_rate_per_minutes",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797188132048",
+          "name": "minimum_fare",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797188154920",
+          "name": "is_active",
+          "type": "BOOLEAN",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "table-id-1797188242715-pirpd6479",
+      "name": "Surge_pricing",
+      "fields": [
+        {
+          "id": "field-1797188281179",
+          "name": "surge_id",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797188310829",
+          "name": "zone_id",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "table-id-1797186270539-qwghlo2es",
+            "fieldId": "field-1797186451413"
+          }
+        },
+        {
+          "id": "field-1797188381955",
+          "name": "multipler",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797188408287",
+          "name": "start_time",
+          "type": "TIMESTAMP",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797188440570",
+          "name": "end_time",
+          "type": "TIMESTAMP",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "table-id-1797188475952-w19nriltt",
+      "name": "Payment ",
+      "fields": [
+        {
+          "id": "field-1797188505163",
+          "name": "paymnet_id",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797188531443",
+          "name": "ride_id",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "table-id-1797111172310-69xz0hpxb",
+            "fieldId": "field-1797111314667"
+          }
+        },
+        {
+          "id": "field-1797188571754",
+          "name": "amount",
+          "type": "DECIMAL",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797188613670",
+          "name": "payment_method",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797188636583",
+          "name": "status",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797188687005",
+          "name": "gateway_transaction_id",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": true
+        },
+        {
+          "id": "field-1797188754177",
+          "name": "failure_reason ",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797188791504",
+          "name": "processed_at",
+          "type": "TIMESTAMP",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797188817298",
+          "name": "created_at",
+          "type": "TIMESTAMP",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        }
+      ]
+    },
+    {
+      "id": "table-id-1797188859673-syxkjr5w9",
+      "name": "rating",
+      "fields": [
+        {
+          "id": "field-id-1797188859673-0fbgsxmzq",
+          "name": "rating_id",
+          "type": "INT",
+          "isPrimary": true,
+          "isNullable": false,
+          "isUnique": true
+        },
+        {
+          "id": "field-1797188966223",
+          "name": "rider_id",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false,
+          "foreignKey": {
+            "tableId": "table-id-1797111172310-69xz0hpxb",
+            "fieldId": "field-1797111211281"
+          }
+        },
+        {
+          "id": "field-1797189006907",
+          "name": "rater_type",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797189115336",
+          "name": "rater_id",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797189138714",
+          "name": "ratee_type",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797189176108",
+          "name": "rate_id",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797189205795",
+          "name": "stars",
+          "type": "INT",
+          "isPrimary": false,
+          "isNullable": false,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797189224253",
+          "name": "comment",
+          "type": "VARCHAR(255)",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        },
+        {
+          "id": "field-1797189248444",
+          "name": "created_at",
+          "type": "TIMESTAMP",
+          "isPrimary": false,
+          "isNullable": true,
+          "isUnique": false
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "id-1797111337094-1l3ef43x9",
+      "name": "RIDERS.Rider_id → Rides.rider_id",
+      "sourceTableId": "table-id-1797110669502-h83pp3ipr",
+      "sourceFieldId": "field-id-1797110669502-9gucqz8gj",
+      "targetTableId": "table-id-1797111172310-69xz0hpxb",
+      "targetFieldId": "field-1797111314667",
+      "type": "one-to-many"
+    },
+    {
+      "id": "id-1797114533943-x72n8extu",
+      "name": "RIDERS.Rider_id → Rides.rider_id",
+      "sourceTableId": "table-id-1797110669502-h83pp3ipr",
+      "sourceFieldId": "field-id-1797110669502-9gucqz8gj",
+      "targetTableId": "table-id-1797111172310-69xz0hpxb",
+      "targetFieldId": "field-1797111314667",
+      "type": "one-to-many"
+    },
+    {
+      "id": "id-1797115715243-fknvm2bje",
+      "name": "Rides.driver_id → Drivers.driver_id",
+      "sourceTableId": "table-id-1797111172310-69xz0hpxb",
+      "sourceFieldId": "field-1797111412064",
+      "targetTableId": "table-id-1797113226015-ynlr4s741",
+      "targetFieldId": "field-1797113260770",
+      "type": "many-to-many"
+    },
+    {
+      "id": "id-1797116325597-4gc9qm153",
+      "name": "vehicales.vehicle_id → Rides.vehicle_id ",
+      "sourceTableId": "table-id-1797113593743-w0re41etq",
+      "sourceFieldId": "field-1797113640802",
+      "targetTableId": "table-id-1797111172310-69xz0hpxb",
+      "targetFieldId": "field-1797111581949",
+      "type": "many-to-many"
+    },
+    {
+      "id": "id-1797189434098-pp6egqf9m",
+      "name": "Rides.rider_id → Payment .ride_id",
+      "sourceTableId": "table-id-1797111172310-69xz0hpxb",
+      "sourceFieldId": "field-1797111314667",
+      "targetTableId": "table-id-1797188475952-w19nriltt",
+      "targetFieldId": "field-1797188531443",
+      "type": "many-to-many"
+    },
+    {
+      "id": "id-1797189704321-5pk7ryfp0",
+      "name": "Drivers.driver_id → vehicales.driver_id",
+      "sourceTableId": "table-id-1797113226015-ynlr4s741",
+      "sourceFieldId": "field-1797113260770",
+      "targetTableId": "table-id-1797113593743-w0re41etq",
+      "targetFieldId": "field-1797113666932",
+      "type": "one-to-many"
+    },
+    {
+      "id": "id-1797189860599-rjdu1exow",
+      "name": "Drivers.driver_id → Driver_location.driver_id",
+      "sourceTableId": "table-id-1797113226015-ynlr4s741",
+      "sourceFieldId": "field-1797113260770",
+      "targetTableId": "table-id-1797185351093-l7ov7cv0i",
+      "targetFieldId": "field-1797185966801",
+      "type": "one-to-many"
+    },
+    {
+      "id": "id-1797195171696-0qjjuzupi",
+      "name": "Surge_pricing.zone_id → pricing_zone.zone_id",
+      "sourceTableId": "table-id-1797188242715-pirpd6479",
+      "sourceFieldId": "field-1797188310829",
+      "targetTableId": "table-id-1797186270539-qwghlo2es",
+      "targetFieldId": "field-1797186451413",
+      "type": "one-to-many"
+    },
+    {
+      "id": "id-1797195273991-jonk7lf94",
+      "name": "rating.rider_id → Rides.ride_id",
+      "sourceTableId": "table-id-1797188859673-syxkjr5w9",
+      "sourceFieldId": "field-1797188966223",
+      "targetTableId": "table-id-1797111172310-69xz0hpxb",
+      "targetFieldId": "field-1797111211281",
+      "type": "one-to-many"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "table-id-1797110669502-h83pp3ipr",
+      "type": "tableNode",
+      "position": {
+        "x": -400,
+        "y": -80
+      },
+      "data": {
+        "table": {
+          "id": "table-id-1797110669502-h83pp3ipr",
+          "name": "RIDERS",
+          "fields": [
+            {
+              "id": "field-id-1797110669502-9gucqz8gj",
+              "name": "Rider_id",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": false,
+              "isUnique": true
+            },
+            {
+              "id": "field-1797110900198",
+              "name": "email",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797110933113",
+              "name": "phone",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797110945032",
+              "name": "name",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797111080310",
+              "name": "age",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797110975623",
+              "name": "profile_image_url",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797111009008",
+              "name": "is_active",
+              "type": "BOOLEAN",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797111051247",
+              "name": "created_at",
+              "type": "TIMESTAMP",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 356,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -400,
+        "y": -80
+      },
+      "dragging": false
+    },
+    {
+      "id": "table-id-1797111172310-69xz0hpxb",
+      "type": "tableNode",
+      "position": {
+        "x": 360,
+        "y": -300
+      },
+      "data": {
+        "table": {
+          "id": "table-id-1797111172310-69xz0hpxb",
+          "name": "Rides",
+          "fields": [
+            {
+              "id": "field-1797111211281",
+              "name": "ride_id",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797111314667",
+              "name": "rider_id",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false,
+              "foreignKey": {
+                "tableId": "table-id-1797110669502-h83pp3ipr",
+                "fieldId": "field-id-1797110669502-9gucqz8gj"
+              }
+            },
+            {
+              "id": "field-1797111412064",
+              "name": "driver_id",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false,
+              "foreignKey": {
+                "tableId": "table-id-1797113226015-ynlr4s741",
+                "fieldId": "field-1797113260770"
+              }
+            },
+            {
+              "id": "field-1797111581949",
+              "name": "vehicle_id ",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false,
+              "foreignKey": {
+                "tableId": "table-id-1797113593743-w0re41etq",
+                "fieldId": "field-1797113640802"
+              }
+            },
+            {
+              "id": "field-1797111676068",
+              "name": "pickup_latitude ",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797111743976",
+              "name": "pickup_longtitute",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797111804717",
+              "name": "pickup_adress",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797111819407",
+              "name": "destination_lattitude",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797111896318",
+              "name": "destination_longitude",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797111972971",
+              "name": "destination_address",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797112096181",
+              "name": "requested_vehicletype",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797112129447",
+              "name": "status",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797112191437",
+              "name": "estimated_fare",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797112227567",
+              "name": "final_fare",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797112270045",
+              "name": "distance_km",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797112334055",
+              "name": "duration_minutes",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797112438137",
+              "name": "requested_at",
+              "type": "TIMESTAMP",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797112457139",
+              "name": "matched_at",
+              "type": "TIMESTAMP",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797112793892",
+              "name": "pickup_at",
+              "type": "TIMESTAMP",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797112813113",
+              "name": "completed_at",
+              "type": "TIMESTAMP",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797112890010",
+              "name": "cancelled_at",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 816,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 360,
+        "y": -300
+      },
+      "dragging": false
+    },
+    {
+      "id": "table-id-1797113226015-ynlr4s741",
+      "type": "tableNode",
+      "position": {
+        "x": -1580,
+        "y": -300
+      },
+      "data": {
+        "table": {
+          "id": "table-id-1797113226015-ynlr4s741",
+          "name": "Drivers",
+          "fields": [
+            {
+              "id": "field-1797113260770",
+              "name": "driver_id",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113284190",
+              "name": "email",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113309501",
+              "name": "phone",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113325158",
+              "name": "name",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113342141",
+              "name": "liscence_number",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113363610",
+              "name": "profile_image_url",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113391934",
+              "name": "rating",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113411063",
+              "name": "total_rides",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113450124",
+              "name": "is_active",
+              "type": "BOOLEAN",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113474032",
+              "name": "is_online",
+              "type": "BOOLEAN",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113506068",
+              "name": "created_at",
+              "type": "TIMESTAMP",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 462,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -1580,
+        "y": -300
+      },
+      "dragging": false
+    },
+    {
+      "id": "table-id-1797113593743-w0re41etq",
+      "type": "tableNode",
+      "position": {
+        "x": -620,
+        "y": 380
+      },
+      "data": {
+        "table": {
+          "id": "table-id-1797113593743-w0re41etq",
+          "name": "vehicales",
+          "fields": [
+            {
+              "id": "field-1797113640802",
+              "name": "vehicle_id",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113666932",
+              "name": "driver_id",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113715179",
+              "name": "license_plate",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113743894",
+              "name": "company",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113747785",
+              "name": "model",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113764723",
+              "name": "year",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113768832",
+              "name": "color",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797113804140",
+              "name": "vehicle_type",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 356,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -620,
+        "y": 380
+      },
+      "dragging": false
+    },
+    {
+      "id": "table-id-1797185351093-l7ov7cv0i",
+      "type": "tableNode",
+      "position": {
+        "x": -1220,
+        "y": 420
+      },
+      "data": {
+        "table": {
+          "id": "table-id-1797185351093-l7ov7cv0i",
+          "name": "Driver_location",
+          "fields": [
+            {
+              "id": "field-1797185940742",
+              "name": "location_id",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797185966801",
+              "name": "driver_id",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": true
+            },
+            {
+              "id": "field-1797186035405",
+              "name": "latitude",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797186060770",
+              "name": "longtiude",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": true
+            },
+            {
+              "id": "field-1797186099226",
+              "name": "heading",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797186145955",
+              "name": "speedkm",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797186185866",
+              "name": "accuracemeters",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797186215984",
+              "name": "updated_at",
+              "type": "TIMESTAMP",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 356,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -1220,
+        "y": 420
+      },
+      "dragging": false
+    },
+    {
+      "id": "table-id-1797186270539-qwghlo2es",
+      "type": "tableNode",
+      "position": {
+        "x": 820,
+        "y": 700
+      },
+      "data": {
+        "table": {
+          "id": "table-id-1797186270539-qwghlo2es",
+          "name": "pricing_zone",
+          "fields": [
+            {
+              "id": "field-1797186451413",
+              "name": "zone_id",
+              "type": "VARCHAR(255)",
+              "isPrimary": true,
+              "isNullable": true,
+              "isUnique": true
+            },
+            {
+              "id": "field-1797186877329",
+              "name": "zone_name",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797187964760",
+              "name": "boundary_polygon",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797187986863",
+              "name": "base_rate_per_km",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188079635",
+              "name": "base_rate_per_minutes",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188132048",
+              "name": "minimum_fare",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188154920",
+              "name": "is_active",
+              "type": "BOOLEAN",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 321,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 820,
+        "y": 700
+      },
+      "dragging": false
+    },
+    {
+      "id": "table-id-1797188242715-pirpd6479",
+      "type": "tableNode",
+      "position": {
+        "x": 220,
+        "y": 580
+      },
+      "data": {
+        "table": {
+          "id": "table-id-1797188242715-pirpd6479",
+          "name": "Surge_pricing",
+          "fields": [
+            {
+              "id": "field-1797188281179",
+              "name": "surge_id",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188310829",
+              "name": "zone_id",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188381955",
+              "name": "multipler",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188408287",
+              "name": "start_time",
+              "type": "TIMESTAMP",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188440570",
+              "name": "end_time",
+              "type": "TIMESTAMP",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 250,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 220,
+        "y": 580
+      },
+      "dragging": false
+    },
+    {
+      "id": "table-id-1797188475952-w19nriltt",
+      "type": "tableNode",
+      "position": {
+        "x": 880,
+        "y": 220
+      },
+      "data": {
+        "table": {
+          "id": "table-id-1797188475952-w19nriltt",
+          "name": "Payment ",
+          "fields": [
+            {
+              "id": "field-1797188505163",
+              "name": "paymnet_id",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188531443",
+              "name": "ride_id",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188571754",
+              "name": "amount",
+              "type": "DECIMAL",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188613670",
+              "name": "payment_method",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188636583",
+              "name": "status",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188687005",
+              "name": "gateway_transaction_id",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": true
+            },
+            {
+              "id": "field-1797188754177",
+              "name": "failure_reason ",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188791504",
+              "name": "processed_at",
+              "type": "TIMESTAMP",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797188817298",
+              "name": "created_at",
+              "type": "TIMESTAMP",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 391,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 880,
+        "y": 220
+      },
+      "dragging": false
+    },
+    {
+      "id": "table-id-1797188859673-syxkjr5w9",
+      "type": "tableNode",
+      "position": {
+        "x": -120,
+        "y": 400
+      },
+      "data": {
+        "table": {
+          "id": "table-id-1797188859673-syxkjr5w9",
+          "name": "rating",
+          "fields": [
+            {
+              "id": "field-id-1797188859673-0fbgsxmzq",
+              "name": "rating_id",
+              "type": "INT",
+              "isPrimary": true,
+              "isNullable": false,
+              "isUnique": true
+            },
+            {
+              "id": "field-1797188966223",
+              "name": "rider_id",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797189006907",
+              "name": "rater_type",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797189115336",
+              "name": "rater_id",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797189138714",
+              "name": "ratee_type",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797189176108",
+              "name": "rate_id",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797189205795",
+              "name": "stars",
+              "type": "INT",
+              "isPrimary": false,
+              "isNullable": false,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797189224253",
+              "name": "comment",
+              "type": "VARCHAR(255)",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            },
+            {
+              "id": "field-1797189248444",
+              "name": "created_at",
+              "type": "TIMESTAMP",
+              "isPrimary": false,
+              "isNullable": true,
+              "isUnique": false
+            }
+          ]
+        }
+      },
+      "width": 260,
+      "height": 391,
+      "selected": false,
+      "positionAbsolute": {
+        "x": -120,
+        "y": 400
+      },
+      "dragging": false
+    }
+  ],
+  "edges": [
+    {
+      "type": "relationship",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#2563EB"
+      },
+      "source": "table-id-1797110669502-h83pp3ipr",
+      "sourceHandle": "field-id-1797110669502-9gucqz8gj-source",
+      "target": "table-id-1797111172310-69xz0hpxb",
+      "targetHandle": "field-1797111314667-target",
+      "id": "edge-id-1797111337094-1l3ef43x9",
+      "data": {
+        "relationship": {
+          "id": "id-1797111337094-1l3ef43x9",
+          "name": "RIDERS.Rider_id → Rides.rider_id",
+          "sourceTableId": "table-id-1797110669502-h83pp3ipr",
+          "sourceFieldId": "field-id-1797110669502-9gucqz8gj",
+          "targetTableId": "table-id-1797111172310-69xz0hpxb",
+          "targetFieldId": "field-1797111314667",
+          "type": "one-to-many"
+        },
+        "showCardinality": true,
+        "showRelationshipText": true
+      },
+      "selected": false
+    },
+    {
+      "type": "relationship",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#2563EB"
+      },
+      "source": "table-id-1797110669502-h83pp3ipr",
+      "sourceHandle": "field-id-1797110669502-9gucqz8gj-source",
+      "target": "table-id-1797111172310-69xz0hpxb",
+      "targetHandle": "field-1797111314667-target",
+      "id": "edge-id-1797114533943-x72n8extu",
+      "data": {
+        "relationship": {
+          "id": "id-1797114533943-x72n8extu",
+          "name": "RIDERS.Rider_id → Rides.rider_id",
+          "sourceTableId": "table-id-1797110669502-h83pp3ipr",
+          "sourceFieldId": "field-id-1797110669502-9gucqz8gj",
+          "targetTableId": "table-id-1797111172310-69xz0hpxb",
+          "targetFieldId": "field-1797111314667",
+          "type": "one-to-many"
+        },
+        "showCardinality": true,
+        "showRelationshipText": true
+      },
+      "selected": false
+    },
+    {
+      "type": "relationship",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#2563EB"
+      },
+      "source": "table-id-1797111172310-69xz0hpxb",
+      "sourceHandle": "field-1797111412064-source",
+      "target": "table-id-1797113226015-ynlr4s741",
+      "targetHandle": "field-1797113260770-target",
+      "id": "edge-id-1797115715243-fknvm2bje",
+      "data": {
+        "relationship": {
+          "id": "id-1797115715243-fknvm2bje",
+          "name": "Rides.driver_id → Drivers.driver_id",
+          "sourceTableId": "table-id-1797111172310-69xz0hpxb",
+          "sourceFieldId": "field-1797111412064",
+          "targetTableId": "table-id-1797113226015-ynlr4s741",
+          "targetFieldId": "field-1797113260770",
+          "type": "many-to-many"
+        }
+      },
+      "selected": false
+    },
+    {
+      "type": "relationship",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#2563EB"
+      },
+      "source": "table-id-1797113593743-w0re41etq",
+      "sourceHandle": "field-1797113640802-source",
+      "target": "table-id-1797111172310-69xz0hpxb",
+      "targetHandle": "field-1797111581949-target",
+      "id": "edge-id-1797116325597-4gc9qm153",
+      "data": {
+        "relationship": {
+          "id": "id-1797116325597-4gc9qm153",
+          "name": "vehicales.vehicle_id → Rides.vehicle_id ",
+          "sourceTableId": "table-id-1797113593743-w0re41etq",
+          "sourceFieldId": "field-1797113640802",
+          "targetTableId": "table-id-1797111172310-69xz0hpxb",
+          "targetFieldId": "field-1797111581949",
+          "type": "many-to-many"
+        }
+      },
+      "selected": false
+    },
+    {
+      "type": "relationship",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#2563EB"
+      },
+      "source": "table-id-1797111172310-69xz0hpxb",
+      "sourceHandle": "field-1797111314667-source",
+      "target": "table-id-1797188475952-w19nriltt",
+      "targetHandle": "field-1797188531443-target",
+      "id": "edge-id-1797189434098-pp6egqf9m",
+      "data": {
+        "relationship": {
+          "id": "id-1797189434098-pp6egqf9m",
+          "name": "Rides.rider_id → Payment .ride_id",
+          "sourceTableId": "table-id-1797111172310-69xz0hpxb",
+          "sourceFieldId": "field-1797111314667",
+          "targetTableId": "table-id-1797188475952-w19nriltt",
+          "targetFieldId": "field-1797188531443",
+          "type": "many-to-many"
+        },
+        "showCardinality": true,
+        "showRelationshipText": true
+      },
+      "selected": false
+    },
+    {
+      "type": "relationship",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#2563EB"
+      },
+      "source": "table-id-1797113226015-ynlr4s741",
+      "sourceHandle": "field-1797113260770-source",
+      "target": "table-id-1797113593743-w0re41etq",
+      "targetHandle": "field-1797113666932-target",
+      "id": "edge-id-1797189704321-5pk7ryfp0",
+      "data": {
+        "relationship": {
+          "id": "id-1797189704321-5pk7ryfp0",
+          "name": "Drivers.driver_id → vehicales.driver_id",
+          "sourceTableId": "table-id-1797113226015-ynlr4s741",
+          "sourceFieldId": "field-1797113260770",
+          "targetTableId": "table-id-1797113593743-w0re41etq",
+          "targetFieldId": "field-1797113666932",
+          "type": "one-to-many"
+        },
+        "showCardinality": true,
+        "showRelationshipText": true
+      },
+      "selected": false
+    },
+    {
+      "type": "relationship",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#2563EB"
+      },
+      "source": "table-id-1797113226015-ynlr4s741",
+      "sourceHandle": "field-1797113260770-source",
+      "target": "table-id-1797185351093-l7ov7cv0i",
+      "targetHandle": "field-1797185966801-target",
+      "id": "edge-id-1797189860599-rjdu1exow",
+      "data": {
+        "relationship": {
+          "id": "id-1797189860599-rjdu1exow",
+          "name": "Drivers.driver_id → Driver_location.driver_id",
+          "sourceTableId": "table-id-1797113226015-ynlr4s741",
+          "sourceFieldId": "field-1797113260770",
+          "targetTableId": "table-id-1797185351093-l7ov7cv0i",
+          "targetFieldId": "field-1797185966801",
+          "type": "one-to-many"
+        },
+        "showCardinality": true,
+        "showRelationshipText": true
+      }
+    },
+    {
+      "type": "relationship",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#2563EB"
+      },
+      "source": "table-id-1797188242715-pirpd6479",
+      "sourceHandle": "field-1797188310829-source",
+      "target": "table-id-1797186270539-qwghlo2es",
+      "targetHandle": "field-1797186451413-target",
+      "id": "edge-id-1797195171696-0qjjuzupi",
+      "data": {
+        "relationship": {
+          "id": "id-1797195171696-0qjjuzupi",
+          "name": "Surge_pricing.zone_id → pricing_zone.zone_id",
+          "sourceTableId": "table-id-1797188242715-pirpd6479",
+          "sourceFieldId": "field-1797188310829",
+          "targetTableId": "table-id-1797186270539-qwghlo2es",
+          "targetFieldId": "field-1797186451413",
+          "type": "one-to-many"
+        },
+        "showCardinality": true,
+        "showRelationshipText": true
+      },
+      "selected": false
+    },
+    {
+      "type": "relationship",
+      "animated": false,
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#2563EB"
+      },
+      "source": "table-id-1797188859673-syxkjr5w9",
+      "sourceHandle": "field-1797188966223-source",
+      "target": "table-id-1797111172310-69xz0hpxb",
+      "targetHandle": "field-1797111211281-target",
+      "id": "edge-id-1797195273991-jonk7lf94",
+      "data": {
+        "relationship": {
+          "id": "id-1797195273991-jonk7lf94",
+          "name": "rating.rider_id → Rides.ride_id",
+          "sourceTableId": "table-id-1797188859673-syxkjr5w9",
+          "sourceFieldId": "field-1797188966223",
+          "targetTableId": "table-id-1797111172310-69xz0hpxb",
+          "targetFieldId": "field-1797111211281",
+          "type": "one-to-many"
+        },
+        "showCardinality": true,
+        "showRelationshipText": true
+      }
+    }
+  ],
+  "timestamp": 1797197770180,
+  "version": "1.0"
+}
